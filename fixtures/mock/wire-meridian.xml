@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sandbox fixture: Meridian Wire (fictional wire service for mock mode).
+     All stories are invented for the demo; nothing here is real news.
+     <scout:age-minutes> makes each item time-relative to the run. -->
+<rss version="2.0" xmlns:scout="https://example.invalid/scout">
+  <channel>
+    <title>Meridian Wire — Top Stories (sandbox)</title>
+    <link>https://example.invalid/meridian</link>
+    <description>Sandbox wire feed for Research Scout mock mode.</description>
+    <item>
+      <title>Harbor City council approves new ferry terminal</title>
+      <link>https://example.invalid/meridian/ferry-terminal-approved</link>
+      <guid>meridian-ferry-001</guid>
+      <pubDate>Fri, 27 Nov 2026 17:05:00 GMT</pubDate>
+      <scout:age-minutes>45</scout:age-minutes>
+      <description>The Harbor City council voted 7-2 on Friday to approve a new ferry terminal on the north waterfront, with construction to begin in spring.</description>
+    </item>
+    <item>
+      <title>Harbor City council approves new ferry terminal</title>
+      <link>https://example.invalid/meridian/ferry-terminal-approved</link>
+      <guid>meridian-ferry-001</guid>
+      <pubDate>Fri, 27 Nov 2026 17:05:00 GMT</pubDate>
+      <scout:age-minutes>45</scout:age-minutes>
+      <description>The Harbor City council voted 7-2 on Friday to approve a new ferry terminal on the north waterfront, with construction to begin in spring.</description>
+    </item>
+    <item>
+      <title>Opinion: The ferry terminal is a mistake the city will regret</title>
+      <link>https://example.invalid/meridian/opinion-ferry-mistake</link>
+      <guid>meridian-opinion-001</guid>
+      <pubDate>Fri, 27 Nov 2026 16:40:00 GMT</pubDate>
+      <scout:age-minutes>70</scout:age-minutes>
+      <description>Our columnist argues the new ferry terminal will cost too much and serve too few. Opinion, not a verifiable news claim.</description>
+    </item>
+    <item>
+      <title>Harbor City marathon route announced for spring race</title>
+      <link>https://example.invalid/meridian/marathon-route</link>
+      <guid>meridian-marathon-001</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
+      <scout:age-minutes>4320</scout:age-minutes>
+      <description>Organisers published the route for the spring marathon. This item is three days old and must be skipped as stale.</description>
+    </item>
+    <item>
+      <title>!!!</title>
+      <link>https://example.invalid/meridian/broken-001</link>
+      <guid>meridian-broken-001</guid>
+      <pubDate>Fri, 27 Nov 2026 17:20:00 GMT</pubDate>
+      <scout:age-minutes>30</scout:age-minutes>
+      <description>Broken data: a title with no claim in it.</description>
+    </item>
+  </channel>
+</rss>

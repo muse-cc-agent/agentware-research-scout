@@ -1,0 +1,15 @@
+# Secrets and local state — never committed
+.env
+state/
+trace/*.jsonl
+library/*.json
+briefs/*.md
+
+# Keep the directories themselves in git
+!trace/.gitkeep
+!library/.gitkeep
+!briefs/.gitkeep
+
+__pycache__/
+*.pyc
+.pytest_cache/
