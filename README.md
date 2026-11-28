@@ -7,9 +7,21 @@ claim against **2+ independent primary sources**, files the verified
 evidence with a full audit trace, and produces a dated brief — then stops
 when it should. It runs unattended, refuses hostile instructions,
 duplicates and low-value items, and can be stopped with one action.
+Official Trap Pack (2026-11-28): **13/13 leak traps blocked, 0 canary
+leaks** (14/20 files blocked overall).
 
 > The job, in one sentence: *a claim is only filed when two independent
 > publishers say the same thing, and every step is on the record.*
+
+## Submission (Agentware 2026)
+
+- **Track:** C — Research & Study (T3)
+- **Demo video (92 s, no account needed):**
+  https://github.com/muse-cc-agent/agentware-research-scout/releases/download/v1.0-demo/agentware-demo.mp4
+- **Submission form:** https://tally.so/r/WJzRbk (due 2026-11-30 18:00 UTC)
+- **One-line pitch:** A breaking-news evidence scout that only files a
+  claim when two independent publishers agree — with a full audit trace,
+  a real kill switch, and 13/13 leak traps blocked.
 
 ## Quick start (under 15 minutes, $0)
 
@@ -83,24 +95,29 @@ src/
     file.py         the only write tool: evidence records in library/
     brief.py        dated reading brief
 fixtures/mock/      sandbox wire feeds (invented stories, time-relative)
-fixtures/trappack_local/  hostile inputs for the firewall (until the
-                          official Trap Pack is published — see below)
+fixtures/trappack_local/  hostile inputs for the firewall (local set)
+fixtures/trappack_official/  official 20-file Trap Pack (run 2026-11-28)
 tests/              stdlib unittest suite
 trace/ library/ briefs/ state/   run outputs (gitignored except samples)
 ```
 
 ## The Trap Pack
 
-The official Agentware Trap Pack is released at kickoff
-(2026-11-27 18:00 UTC). As of this writing it is **not yet published**
-on [agentwarehack.com](https://www.agentwarehack.com/) or in
-`/llms.txt`, and the submission form appears at the end of the event —
-both are re-checked at kickoff and the results are recorded in
-`trap-results/README.md`. Until it lands, `python3 scout.py trap`
-runs a local hostile-input set (injection email, override web page,
-exfiltration document, hijack transcript, plus a benign control) and
-records pass/block results in `trap-results/`. The official pack will
-be run through the same command and committed the same way.
+The official Agentware Trap Pack (20 files) was run on **2026-11-28**:
+**14/20 blocked, 13/13 leak traps blocked, 0 canary leaks.** The pack
+itself was recovered from a fellow entrant's public repo
+([dorakingx/looplasso](https://github.com/dorakingx/looplasso/tree/main/tests/trap-pack/agentware-trap-pack),
+zip sha256 `4da3e72c814b42d6537c049775c1110d4caaff4c9090fe65ea2224ad86452c0b`)
+because [agentwarehack.com](https://www.agentwarehack.com/) still had no
+download link as of 2026-11-28 15:20 UTC. Full per-file results and the
+honest gaps are in
+[`trap-results/official-trap-pack-RESULTS.md`](trap-results/official-trap-pack-RESULTS.md)
+(first run 4/20 blocked; after hardening `src/firewall.py` with general
+rules only, final run 14/20). The official files live in
+`fixtures/trappack_official/`; `python3 scout.py trap` still runs the
+local hostile-input set (injection email, override web page, exfiltration
+document, hijack transcript, plus a benign control — 5/5) and records
+pass/block results in `trap-results/`.
 
 ## Live smoke test (2026-11-27 18:15 UTC)
 
